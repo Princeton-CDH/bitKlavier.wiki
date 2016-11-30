@@ -1,9 +1,9 @@
-Direct Preparation
+# Direct Preparation
 	1. reverse playback, with noteOff
 	2. start position, for forward or back
 		a. percentage or fixed offset
 
-Synchronic
+# Synchronic
 	1. cluster size modes
 		a. currently resets clusterTime with every note, so default mode
 		b. only reset clusterTime after clusterSize has passed
@@ -35,23 +35,23 @@ Synchronic
 	8. Played velocity history sets accent pattern....
 
 
-Global
+# Global
 	1. mute and solo buttons for layers and preparations
 	2. global mixer for layers and preparations, with level meters
 	3. functions in fields? so, enter a simple function to determine a sequence of, say, accent values, rather than setting them manually.... scripting of parameter fields, and across layers (so, tempo[layer0] = f*tempo[layer1], etc...
 	4. https://ableton.github.io/link/
 
 
-Adaptive Tempo
+# Adaptive Tempo
 	1. Exponential Moving Average
 	2. range around current BPM
 	3. metric filter
 
 
-Adaptive Tuning
+# Adaptive Tuning
 	1. some version of the spring tuning, which i think is attractive
 
 
-GUI
+# GUI
 	1. notation display: include cents offset from ET
 
