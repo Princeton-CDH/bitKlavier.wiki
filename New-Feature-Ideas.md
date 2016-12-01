@@ -36,22 +36,22 @@
 
 
 # Global
-	1. mute and solo buttons for layers and preparations
-	2. global mixer for layers and preparations, with level meters
-	3. functions in fields? so, enter a simple function to determine a sequence of, say, accent values, rather than setting them manually.... scripting of parameter fields, and across layers (so, tempo[layer0] = f*tempo[layer1], etc...
-	4. https://ableton.github.io/link/
+1. mute and solo buttons for layers and preparations
+1. global mixer for layers and preparations, with level meters
+1. functions in fields? so, enter a simple function to determine a sequence of, say, accent values, rather than setting them manually.... scripting of parameter fields, and across layers (so, tempo[layer0] = f*tempo[layer1], etc...
+1. https://ableton.github.io/link/
 
 
 # Adaptive Tempo
-	1. Exponential Moving Average
-	2. range around current BPM
-	3. metric filter
+1. Exponential Moving Average
+1. range around current BPM
+1. metric filter
 
 
 # Adaptive Tuning
-	1. some version of the spring tuning, which i think is attractive
+1. some version of the spring tuning, which i think is attractive
 
 
 # GUI
-	1. notation display: include cents offset from ET
+1. notation display: include cents offset from ET
 
