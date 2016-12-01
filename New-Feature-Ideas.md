@@ -12,27 +12,25 @@
 2. cluster threshold
     1. set it by number of beats, instead of directly in ms (but still display ms)
         1. toggle on/off to have it track adaptive tempo or not...
-3. have a noteOff sync mode that is exactly the same as firstNote/lastNote, but where noteOff messages control everything instead of noteOn msgs
-    1. what to call it?
-    1. also, would need "silent when keys down" toggle to reproduce original noteOff sync behavior
-4. Reverse; 
-    1. negative Note Length multiplier makes it go in reverse...
 5. Redo the sync modes, 
-    1. only three:
-        1. first note
-        1. last note
-        1. note off
+    1. only two choices:
+        1. first note or last note
+        1. noteOn or noteOff
     1. parameter sync "beats-to-skip" field, so if this is:
         1. 0, then it's equivalent to "first note start" and "note off start" and "last note sync/start"
         1. 1, then it's equivalent to "first note sync" and "note off sync"
         1. NEW: could be greater than 1
         1. NEW: could be off... so parameter index would never get reset....
+    1. also, would need "silent when keys down" toggle to reproduce original noteOff sync behavior
+        1. which could also now be used in noteOn mode, which is interesting
     1. setup preset reading to account for this
 6. NEW: sync on/off flags
     1. can turn metronome syncing on/off (on by default; off, playing would just change the notes in the metronome)
     1. can turn parameter syncing on/off (on by default; off phasing of parameter indices would continue)
 7. Played note length sets synchronic note length(s), in some way; perhaps sets note length pattern...
 8. Played velocity history sets accent pattern....
+4. Reverse; 
+    1. negative Note Length multiplier makes it go in reverse... DONE
 
 
 # Global
@@ -54,4 +52,3 @@
 
 # GUI
 1. notation display: include cents offset from ET
-
