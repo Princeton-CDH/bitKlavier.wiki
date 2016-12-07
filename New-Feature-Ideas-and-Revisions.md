@@ -38,6 +38,12 @@
 1. global mixer for layers and preparations, with level meters
 1. functions in fields? so, enter a simple function to determine a sequence of, say, accent values, rather than setting them manually.... scripting of parameter fields, and across layers (so, tempo[layer0] = f*tempo[layer1], etc...
 1. https://ableton.github.io/link/
+1. decouple keymap from preparation... create layer configuration, edit windows for preparations
+1. copy/paste preparations and keymaps
+1. menus of preparations and components
+1. Direct/Main become the same, Preset keymaps become part of Direct/Main
+1. option-key to show on keymap (gray?) what other layers are active, click on grayed keys to move to that layer. specifically useful for Preset keymaps, when embedded in layers of Direct/Main
+
 
 
 # Adaptive Tempo
