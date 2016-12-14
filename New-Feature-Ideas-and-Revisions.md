@@ -31,7 +31,11 @@
 8. Played velocity history sets accent pattern....
 4. Reverse; 
     1. negative Note Length multiplier makes it go in reverse... DONE
+1. Possibly have "end transposition" and curvature" as proposed for Nostalgic
 
+# Nostalgic
+1. have "end transposition" value to enable pitch gliss up or down; 0 by default
+    1. with it, have "curvature" value: =1 => linear; >1 => concave; <1 => convex, using same curvature functions from cyclotron and others 
 
 # Global
 1. mute and solo buttons for layers and preparations
