@@ -37,6 +37,8 @@
 1. have "end transposition" value to enable pitch gliss up or down; 0 by default
     1. with it, have "curvature" value: =1 => linear; >1 => concave; <1 => convex, using same curvature functions from cyclotron and others 
     1. could specify in transposition field, something like this: 0<2>1, so would transpose up by 1 half-step with curvature 2
+    1. or 0=>1[2] for the same behavior, or just 0=>1 which implies default curvature of 1
+    1. or 0=2>1, 0=0.5>1
 
 # Global
 1. mute and solo buttons for layers and preparations
