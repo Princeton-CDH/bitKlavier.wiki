@@ -65,3 +65,10 @@
 
 # GUI
 1. notation display: include cents offset from ET
+
+# Sounds
+1. harpsichord (i have a good open source library)
+2. steel drums! (we have done the recording for a very nice sample library, with Josh; needs editing, etc...)
+3. organ (we have also done a good recording of the pump organ we have; needs editing)
+4. clavichord (complicated! what to do with aftertouch and so on)
+5. any way to allow users to import their own libraries, given specifications?
