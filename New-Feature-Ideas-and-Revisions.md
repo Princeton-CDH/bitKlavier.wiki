@@ -77,5 +77,5 @@
 1. if a modification map is simply replacing one preparation with another, we could either:
     1. have it be a dead-end, once the replacement is made, that keymap won't make further changes
     2. have it loop, where that keymap will swap back and forth between the original and the modified
-2. or, we could have several preparations in a sequence that the keymap moves between, either looping, or stopping once it gets to the last modified preparation.
+2. or, we could have several preparations in a sequence that the keymap moves between, either looping, reversing, or stopping once it gets to the last modified preparation.
 3. once we have scripting, scripted changes could continue iteratively, even if we reach the last preparation in a sequence, or it could stop as well
