@@ -59,8 +59,9 @@
 1. metric filter
 
 
-# Adaptive Tuning
-1. some version of the spring tuning, which i think is attractive
+# Tuning
+1. adaptive tuning: some version of the spring tuning, which i think is attractive
+2. non-octave delimited custom tunings; anything other than 12 -- any size input custom scale, up to 88. or 61:-2
 
 
 # GUI
