@@ -82,3 +82,7 @@
     2. have it loop, where that keymap will swap back and forth between the original and the modified
 2. or, we could have several preparations in a sequence that the keymap moves between, either looping, reversing, or stopping once it gets to the last modified preparation.
 3. once we have scripting, scripted changes could continue iteratively, even if we reach the last preparation in a sequence, or it could stop as well
+
+
+# Preparations In General
+1. reset keymap; every preparation has a keymap that resets active to static -- enables, for one, resetting of adaptive tuning and tempo multipliers, but any other mods as well
