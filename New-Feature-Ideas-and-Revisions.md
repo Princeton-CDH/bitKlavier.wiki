@@ -4,6 +4,7 @@
 1. percentage or fixed offset
 
 # Synchronic
+1. envelope shaping, lots of possibilities
 1. cluster size modes
     1. currently resets clusterTime with every note, so default mode
     1. only reset clusterTime after clusterSize has passed
@@ -34,6 +35,7 @@
 1. Possibly have "end transposition" and curvature" as proposed for Nostalgic
 
 # Nostalgic
+1. envelope shaping, lots of possibilities
 1. have "end transposition" value to enable pitch gliss up or down; 0 by default
     1. with it, have "curvature" value: =1 => linear; >1 => concave; <1 => convex, using same curvature functions from cyclotron and others 
     1. could specify in transposition field, something like this: 0<2>1, so would transpose up by 1 half-step with curvature 2
