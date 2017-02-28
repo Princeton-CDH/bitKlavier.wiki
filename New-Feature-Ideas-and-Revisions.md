@@ -89,6 +89,7 @@
     1. "inversion" prep
     2. Essl and related algorithmic pitch work
     3. music21 link?
+    4. traps
 
 # Preparations In General
 1. reset keymap; every preparation has a keymap that resets active to static -- enables, for one, resetting of adaptive tuning and tempo multipliers, but any other mods as well
