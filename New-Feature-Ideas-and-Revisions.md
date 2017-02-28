@@ -86,6 +86,9 @@
 # New Preparations or Meta-preparations
 1. Blendrónic
 2. "Harmonizer" pitch structure meta-prep
+    1. "inversion" prep
+    2. Essl and related algorithmic pitch work
+    3. music21 link?
 
 # Preparations In General
 1. reset keymap; every preparation has a keymap that resets active to static -- enables, for one, resetting of adaptive tuning and tempo multipliers, but any other mods as well
