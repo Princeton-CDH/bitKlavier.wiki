@@ -85,7 +85,8 @@
 
 # New Preparations or Meta-preparations
 1. Blendrónic
-2. "Harmonizer" pitch structure meta-prep
+2. Pitch structure meta-prep
+    1. harmonizer
     1. "inversion" prep
     2. Essl and related algorithmic pitch work
     3. music21 link?
