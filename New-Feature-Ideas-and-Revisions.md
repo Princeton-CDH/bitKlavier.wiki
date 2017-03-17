@@ -1,5 +1,6 @@
 # Direct Preparation
-1. enveloping, mirroring synchronic
+1. have Sustain Length param, as we do in Synchronic
+    1. could then do reverse, easily
 1. reverse playback, with noteOff
 1. start position, for forward or back
 1. percentage or fixed offset
