@@ -52,9 +52,6 @@
 1. decouple keymap from preparation... create layer configuration, edit windows for preparations
 1. copy/paste preparations and keymaps
 1. menus of preparations and components
-1. Direct/Main become the same, Preset keymaps become part of Direct/Main
-1. option-key to show on keymap (gray?) what other layers are active, click on grayed keys to move to that layer. specifically useful for Preset keymaps, when embedded in layers of Direct/Main
-
 
 
 # Adaptive Tempo
@@ -77,13 +74,14 @@
 3. organ (we have also done a good recording of the pump organ we have; needs editing)
 4. clavichord (complicated! what to do with aftertouch and so on)
 5. any way to allow users to import their own libraries, given specifications?
+6. have user sample sets associated with Direct preparation definitions 
 
 # Modification Maps
 1. if a modification map is simply replacing one preparation with another, we could either:
     1. have it be a dead-end, once the replacement is made, that keymap won't make further changes
     2. have it loop, where that keymap will swap back and forth between the original and the modified
 2. or, we could have several preparations in a sequence that the keymap moves between, either looping, reversing, or stopping once it gets to the last modified preparation.
-3. once we have scripting, scripted changes could continue iteratively, even if we reach the last preparation in a sequence, or it could stop as well
+3. once we have scripting, scripted changes could continue iteratively, even if we reach the last preparation in a sequence, or it could stop as well; so, for example: tuning fundamental [7 2 0] would iterate through fundamentals each time activated
 
 # New Preparations or Meta-preparations
 1. Blendrónic
