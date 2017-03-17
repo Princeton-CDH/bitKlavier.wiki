@@ -1,4 +1,5 @@
 # Direct Preparation
+1. enveloping, mirroring synchronic
 1. reverse playback, with noteOff
 1. start position, for forward or back
 1. percentage or fixed offset
