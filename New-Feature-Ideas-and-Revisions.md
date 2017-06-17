@@ -45,9 +45,10 @@
     1. or 0=2>1, 0=0.5>1
 
 # Global
-1. mute and solo buttons for layers and preparations
-1. global mixer for layers and preparations, with level meters
-1. functions in fields? so, enter a simple function to determine a sequence of, say, accent values, rather than setting them manually.... scripting of parameter fields, and across layers (so, tempo[layer0] = f*tempo[layer1], etc...
+1. scripting.
+    1. functions in fields? 
+        1. so, enter a simple function to determine a sequence of, say, accent values, rather than setting them manually.... scripting of parameter fields, and across layers (so, tempo[layer0] = f*tempo[layer1], etc...
+    2. imagine a harmonizer: script within Direct that made transposition choices based on incoming notes. 
 1. https://ableton.github.io/link/
 1. decouple keymap from preparation... create layer configuration, edit windows for preparations
 1. copy/paste preparations and keymaps
