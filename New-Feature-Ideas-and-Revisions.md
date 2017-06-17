@@ -75,6 +75,7 @@
 4. clavichord (complicated! what to do with aftertouch and so on)
 5. any way to allow users to import their own libraries, given specifications?
 6. have user sample sets associated with Direct preparation definitions 
+    2. could use the SFZ format: https://en.m.wikipedia.org/wiki/SFZ_(file_format)
 
 # Modification Maps
 1. if a modification map is simply replacing one preparation with another, we could either:
