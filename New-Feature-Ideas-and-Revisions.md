@@ -6,6 +6,7 @@
 1. percentage or fixed offset
 
 # Synchronic
+1. release-velocity sets Synchronic velocity option; think of the last two measures of Etude #1
 1. envelope shaping, lots of possibilities
 1. cluster size modes
     1. currently resets clusterTime with every note, so default mode
