@@ -5,7 +5,7 @@
 
 to juce_StandaloneFilterApp.cpp::initialise()
 
-    1. can't do this for plugIn, as host sets titlebar
+BUT, if we do this, we have to move the Options button functionality elsewhere, probably to a pulldown menu. might cause other problems, cross-platform, dunno
 
 # Direct Preparation
 1. have Sustain Length param, as we do in Synchronic
