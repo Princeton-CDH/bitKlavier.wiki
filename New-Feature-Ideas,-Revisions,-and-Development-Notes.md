@@ -1,5 +1,6 @@
 # Development Notes
-1. in order to over-ride the native JUCE titlebar in the standalone, add this line:
+### standalone titlebar configuration
+in order to over-ride the native JUCE titlebar in the standalone, add this line:
 
 `mainWindow->setUsingNativeTitleBar(true);`
 
