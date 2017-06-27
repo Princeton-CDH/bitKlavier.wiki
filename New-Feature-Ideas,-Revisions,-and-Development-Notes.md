@@ -1,6 +1,8 @@
 # Development Notes
-1. in order to over-ride the native JUCE titlebar in the standalone, add this line 
-mainWindow->setUsingNativeTitleBar(true);
+1. in order to over-ride the native JUCE titlebar in the standalone, add this line:
+
+`mainWindow->setUsingNativeTitleBar(true);`
+
 to juce_StandaloneFilterApp.cpp::initialise()
     1. can't do this for plugIn, as host sets titlebar
 
