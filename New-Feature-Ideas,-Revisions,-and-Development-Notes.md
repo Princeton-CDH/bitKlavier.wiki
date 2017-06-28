@@ -107,4 +107,5 @@ BUT, if we do this, we have to move the Options button functionality elsewhere, 
 3. Sequencer idea
 
 # Preparations In General
+1. export/import individual preparations
 1. reset keymap; every preparation has a keymap that resets active to static -- enables, for one, resetting of adaptive tuning and tempo multipliers, but any other mods as well
