@@ -1,3 +1,6 @@
+# General
+1.  online forum for sharing galleries, preparations, perhaps with demo sound files; can CDH help?
+
 # Development Notes
 ### standalone titlebar configuration
 in order to over-ride the native JUCE titlebar in the standalone, add this line:
