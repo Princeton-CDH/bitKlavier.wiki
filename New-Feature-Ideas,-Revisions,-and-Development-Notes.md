@@ -11,6 +11,13 @@ to juce_StandaloneFilterApp.cpp::initialise()
 
 BUT, if we do this, we have to move the Options button functionality elsewhere, probably to a pulldown menu. might cause other problems, cross-platform, dunno
 
+### component refocus fix in JUCE source
+added `&& prevFocused->isShowing()` to this line:
+`if (prevFocused != nullptr && prevFocused->isShowing())`
+in `modalStateFinished (int result)` in juce_PopupMenu.cpp
+seems to fix a crash when clicking in Construction area while a menu is open in Overtop
+will need to check this with future JUCE versions
+
 # Direct Preparation
 1. have Sustain Length param, as we do in Synchronic
     1. could then do reverse, easily
