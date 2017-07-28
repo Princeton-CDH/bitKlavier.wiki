@@ -13,8 +13,11 @@ BUT, if we do this, we have to move the Options button functionality elsewhere, 
 
 ### component refocus fix in JUCE source
 added `&& prevFocused->isShowing()` to this line:
+
 `if (prevFocused != nullptr && prevFocused->isShowing())`
+
 in `modalStateFinished (int result)` in juce_PopupMenu.cpp
+
 seems to fix a crash when clicking in Construction area while a menu is open in Overtop
 will need to check this with future JUCE versions
 
