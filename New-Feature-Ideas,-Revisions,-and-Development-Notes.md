@@ -21,6 +21,56 @@ in `modalStateFinished (int result)` in juce_PopupMenu.cpp
 seems to fix a crash when clicking in Construction area while a menu is open in Overtop
 will need to check this with future JUCE versions
 
+### open Alert on Quit when gallery is dirty
+needed to modify JUCE source to do this, as follows:
+
+juce_AudioProcessor.h, add public pure virtual functions to AudioProcessor:
+
+    'if(mainWindow->getAudioProcessor()->isDirty())
+        {
+            int saveBeforeQuit = AlertWindow::showOkCancelBox (AlertWindow::QuestionIcon,
+                                                               "The current gallery has changed!",
+                                                               "do you want to save it before quitting?",
+                                                               "Yes!",
+                                                               "Nope",
+                                                               0,
+                                                               //ModalCallbackFunction::forComponent (alertBoxResultChosen, this)
+                                                               nullptr);
+            DBG("BK systemRequestedQuit()");
+            
+            if(saveBeforeQuit == 1) mainWindow->getAudioProcessor()->saveOnClose();
+        }'
+
+in juce_StandaloneFilterWindow.h, add a similar chunk of code to function closeButtonPressed()
+
+    `if(pluginHolder->processor->isDirty())
+        {
+            int saveBeforeQuit = AlertWindow::showOkCancelBox (AlertWindow::QuestionIcon,
+                                                               "The current gallery has changed!",
+                                                               "do you want to save it before quitting?",
+                                                               "Yes!",
+                                                               "Nope",
+                                                               0,
+                                                               //ModalCallbackFunction::forComponent (alertBoxResultChosen, this)
+                                                               nullptr);
+            DBG("BK closeButtonPressed()");
+            if(saveBeforeQuit == 1) pluginHolder->processor->saveOnClose();
+        }`
+
+Finally, in our own PluginProcessor.h, override the following two public functions in BKAudioProcessor
+
+    `void saveOnClose() override
+    {
+        DBG("SAVE ON CLOSE CALLED");
+        saveGallery();
+    }
+    
+
+    bool isDirty() override
+    {
+        return gallery->isGalleryDirty();
+    }`
+
 # Direct Preparation
 1. have Sustain Length param, as we do in Synchronic
     1. could then do reverse, easily
