@@ -26,6 +26,11 @@ needed to modify JUCE source to do this, as follows:
 
 juce_AudioProcessor.h, add public pure virtual functions to AudioProcessor:
 
+    `virtual void saveOnClose() = 0;
+    virtual bool isDirty() = 0;`
+
+then, in juce_StandaloneFilterApp.cpp, add the following to systemRequestedQuit():
+
     'if(mainWindow->getAudioProcessor()->isDirty())
         {
             int saveBeforeQuit = AlertWindow::showOkCancelBox (AlertWindow::QuestionIcon,
