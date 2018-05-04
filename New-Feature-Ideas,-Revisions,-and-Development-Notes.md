@@ -26,6 +26,8 @@
 
 # Tuning
 1. adaptive tuning: some version of the spring tuning, which i think is attractive
+-- prototyping in js with Aatish, using Toxiclib: https://github.com/hapticdata/toxiclibsjs.
+-- port to C++ or try to embed js?
 2. non-octave delimited custom tunings; anything other than 12 -- any size input custom scale, up to 88. or 61:-2
 3. absolute tuning; each key can be assigned an offset, relative to given tuning/fundamental
 
