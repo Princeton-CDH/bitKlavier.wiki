@@ -3,6 +3,11 @@
 # Development Notes
 
 # Direct Preparation
+two possibilities:
+- A keyboard at the bottom, like the Absolute keyboard in tuning, and each key would allow an individual transposition or set of transpositions. So 60:4, or 60:[0 4 7]. I suppose click-drag would be usable for single transpositions, but for harmonizing, the text editor would be needed. 
+- A “preparation sequencer” or some such where you could have a counter that would count the notes played (or clusters played, within a threshold, I suppose) and for each count the preparation values would change in prepared ways. You could have a counter max of, say, three, and for each one the transposition, resonance, etc… would change, and it would cycle through those as you played notes into it. Reset would restart the counter.
+
+(1) seems pretty straightforward, (2) more complex, and something that could conceivably apply to any kind if preparation, but possibly pretty messy. (1) would allow implementation of the trap idea I mentioned, though it would be done manually rather than algorithmically, so perhaps not as interesting, but still in the spirit of bK as it is, and avoiding the potentially complicated idea of scripting.
 
 # Synchronic
 ## scripting
